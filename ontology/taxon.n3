@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/cherax-destructor> a eco:ArthropodSpecimen ;
+    dct:title "Cherax destructor (Common Yabby)" ;
+    dwc:scientificName "Cherax destructor" ;
+    dwc:vernacularName "Common yabby" ;
+    dwc:order "Decapoda" ;
+    dwc:family "Parastacidae" ;
+    eco:bodyPlan "decapod" ;
+    eco:bodyLengthM "0.12"^^xsd:decimal ;
+    eco:spanM "0.216"^^xsd:decimal ;
+    eco:adultMassKg "0.06"^^xsd:decimal ;
+    eco:groundContact "tarsus_or_dactyl_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cherax-destructor#socket_tarsus_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cherax-destructor#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cherax-destructor#socket_display> .

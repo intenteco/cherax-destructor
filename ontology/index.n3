@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/cherax-destructor> a eco:ArthropodSpecimen ;
+    dct:title "Cherax destructor (Common Yabby)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/cherax-destructor#taxon> .

@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.0538875013589859,
+      0.06071250140666962,
+      0.11420000344514847
+    ],
+    "bounds_min": [
+      -0.0538875013589859,
+      0.0015999999595806003,
+      -0.08399999886751175
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.3290981948375702,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.031156251206994057,
+      0.01510000228881836
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 20,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.3290981948375702,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 13216,
+    "vertex_count": 6726,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 217664,
+    "path": "\\\\?\\C:\\github\\eco-intent\\cherax-destructor\\dist\\cherax-destructor.10d",
+    "sha256": "017d6d00f9c3d38359c677de4849b9c7c8fd52e0caf907096e3dc4842517deb8"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 135780,
+      "camera_distance_applied": 0.3290981948375702,
+      "camera_distance_requested": 0.3290981948375702,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.031156251206994057,
+        0.01510000228881836
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "857c77c125f9a98cd73df76f4f8607d0aa1cd353bf6c19277a07c9ea6330338f",
+      "width": 2048
+    },
+    {
+      "bytes": 141265,
+      "camera_distance_applied": 0.3290981948375702,
+      "camera_distance_requested": 0.3290981948375702,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.031156251206994057,
+        0.01510000228881836
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "f76db4206c7be08891b399b0d5cf5baf2796b371c92627e4d09e8d2d4c322176",
+      "width": 2048
+    },
+    {
+      "bytes": 136167,
+      "camera_distance_applied": 0.3290981948375702,
+      "camera_distance_requested": 0.3290981948375702,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.031156251206994057,
+        0.01510000228881836
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "78e033882d01d6d0ce2b261a2eff9ee65f6a8cf8c70159f623ff6e7e00afd80d",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-18",
+  "slug": "cherax-destructor",
+  "inspected_by_generator": false
+}
