@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/cherax-destructor"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/cherax-destructor"
 "@type": "HypermediaAssetManifest"
 name: "cherax-destructor"
 slug: "cherax-destructor"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:8882d3d7a97d17bff0e0a98996109f841255ba9ce7362fdbe68c3bb50e27e8c6"
   pre_upgrade_sha256: "8882d3d7a97d17bff0e0a98996109f841255ba9ce7362fdbe68c3bb50e27e8c6"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0539, 0.0016, -0.084]
+  aabb_max_m: [0.0539, 0.0607, 0.1142]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
