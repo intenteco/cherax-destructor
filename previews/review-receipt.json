@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1472640,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cherax-destructor\\dist\\cherax-destructor-pbr.10d",
+    "path": "cherax-destructor/dist/cherax-destructor-pbr.10d",
     "sha256": "cfd2a6f1c85e8c5e1b0b0387b3c029f2a3c932903a21ece37c62790634bd5f12"
   },
   "textures": {
     "asset_key": "outputs/cherax-destructor-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\cherax-destructor\\dist\\cherax-destructor.hmc",
+    "hmc_path": "cherax-destructor/dist/cherax-destructor.hmc",
     "hmc_sha256": "4d4d4884f6c50c694a87fce935c456e00fcd2ad1729bfdca542bf9d6dd7e4a2c",
     "requested": 2,
     "resident": 2
